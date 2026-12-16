@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNaturen – Den naturvårdande trädgårdsmästaren (version 3)</title>
+<meta name="description" content="CNaturen delar kunskap om hållbara gröna miljöer, odling och biologisk mångfald. Cecilia Lignell är biolog och trädgårdsmästare.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="stil-v3.css?v=1">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="blad-g" cx="40%" cy="35%" r="75%"><stop offset="0" stop-color="#9ED08A"/><stop offset=".6" stop-color="#5FA85E"/><stop offset="1" stop-color="#3C8650"/></radialGradient>
+    <radialGradient id="blad-g2" cx="45%" cy="40%" r="75%"><stop offset="0" stop-color="#7FBF7A"/><stop offset=".6" stop-color="#3F9A5A"/><stop offset="1" stop-color="#2A7048"/></radialGradient>
+    <linearGradient id="blom-g" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#F2702A"/><stop offset=".6" stop-color="#F8993F"/><stop offset="1" stop-color="#FFC27A"/></linearGradient>
+    <radialGradient id="aplet" cx="45%" cy="40%" r="65%"><stop offset="0" stop-color="#FFEBA0"/><stop offset=".55" stop-color="#F5B335"/><stop offset="1" stop-color="#C9751C"/></radialGradient>
+
+    <!-- stort kapucinerblad: runt, med strålande nerver -->
+    <symbol id="kapblad" viewBox="0 0 100 100">
+      <path d="M50 4 C72 4 96 24 96 52 C96 78 74 96 50 96 C26 96 4 78 4 52 C4 24 28 4 50 4Z" fill="url(#blad-g)" stroke="#2A6544" stroke-width="3"/>
+      <path d="M50 52 L50 8 M50 52 L84 22 M50 52 L94 52 M50 52 L84 84 M50 52 L50 94 M50 52 L16 84 M50 52 L6 52 M50 52 L16 22" stroke="#C6E8A8" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".85"/>
+      <path d="M50 52 L66 14 M50 52 L90 36 M50 52 L90 68 M50 52 L66 90 M50 52 L34 90 M50 52 L10 68 M50 52 L10 36 M50 52 L34 14" stroke="#2A6544" stroke-width="1.2" fill="none" opacity=".5"/>
+      <circle cx="50" cy="52" r="5" fill="#D8F0BE"/>
+    </symbol>
+    <symbol id="kapblad2" viewBox="0 0 100 100">
+      <path d="M50 4 C72 4 96 24 96 52 C96 78 74 96 50 96 C26 96 4 78 4 52 C4 24 28 4 50 4Z" fill="url(#blad-g2)" stroke="#1F5A3A" stroke-width="3"/>
+      <path d="M50 52 L50 8 M50 52 L84 22 M50 52 L94 52 M50 52 L84 84 M50 52 L50 94 M50 52 L16 84 M50 52 L6 52 M50 52 L16 22" stroke="#B5E0A0" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".8"/>
+      <circle cx="50" cy="52" r="5" fill="#CDEBB4"/>
+    </symbol>
+    <!-- kapucinerblomma, fem kronblad med mörka ådror och gul strupe -->
+    <symbol id="kapblom" viewBox="0 0 100 100">
+      <g stroke="#B5451A" stroke-width="2" fill="url(#blom-g)">
+        <path d="M50 64 C22 58 6 34 20 16 C34 2 52 10 54 26 C56 42 54 54 50 64Z" transform="rotate(-42 50 64)"/>
+        <path d="M50 64 C22 58 6 34 20 16 C34 2 52 10 54 26 C56 42 54 54 50 64Z" transform="rotate(-8 50 64)"/>
+        <path d="M50 64 C22 58 6 34 20 16 C34 2 52 10 54 26 C56 42 54 54 50 64Z" transform="rotate(28 50 64)"/>
+        <path d="M50 64 C32 70 22 90 34 96 C46 100 58 88 50 64Z"/>
+        <path d="M50 64 C68 70 78 90 66 96 C54 100 42 88 50 64Z"/>
+      </g>
+      <g stroke="#C5501E" stroke-width="1.6" fill="none" stroke-linecap="round">
+        <path d="M50 64 L22 34 M50 64 L36 22 M50 64 L50 18"/>
+        <path d="M50 64 L58 26 M50 64 L80 32 M50 64 L40 84 M50 64 L60 84"/>
+      </g>
+      <circle cx="50" cy="64" r="8" fill="#FFD25A" stroke="#D2761A" stroke-width="1.6"/>
+      <circle cx="50" cy="64" r="3.5" fill="#D2461A"/>
+    </symbol>
+    <!-- knopp -->
+    <symbol id="knopp" viewBox="0 0 40 60">
+      <path d="M20 58 C4 44 2 22 20 4 C38 22 36 44 20 58Z" fill="url(#blom-g)" stroke="#B5451A" stroke-width="2"/>
+      <path d="M20 10 L20 52" stroke="#C5501E" stroke-width="1.4"/>
+      <path d="M12 6 C14 14 26 14 28 6 C24 2 16 2 12 6Z" fill="#5FA85E" stroke="#2A6544" stroke-width="1.5"/>
+    </symbol>
+
+    <!-- lång hängande ranka med blad, blommor och knoppar -->
+    <symbol id="ranka" viewBox="0 0 220 700">
+      <g fill="none" stroke="#5C8A4C" stroke-width="4" stroke-linecap="round">
+        <path d="M110 0 C96 90 150 150 124 240 C104 310 60 350 84 440 C104 510 150 540 132 650"/>
+        <path d="M124 240 C170 262 196 320 182 390"/>
+        <path d="M84 440 C48 470 36 540 54 610"/>
+        <path d="M110 0 C80 50 60 40 40 70"/>
+      </g>
+      <g fill="none" stroke="#5C8A4C" stroke-width="2.4" stroke-linecap="round">
+        <path d="M182 390 C198 396 206 412 198 422 C190 430 178 422 184 412"/>
+        <path d="M54 610 C40 622 40 642 52 646 C64 648 68 634 60 630"/>
+        <path d="M132 650 C146 662 152 680 142 688 C134 692 128 684 134 678"/>
+      </g>
+      <use href="#kapblad" x="30" y="20" width="84" height="84"/>
+      <use href="#kapblom" x="108" y="78" width="66" height="66"/>
+      <use href="#kapblad2" x="116" y="160" width="92" height="92"/>
+      <use href="#kapblom" x="40" y="232" width="70" height="70"/>
+      <use href="#knopp" x="150" y="300" width="30" height="45"/>
+      <use href="#kapblad" x="130" y="330" width="76" height="76"/>
+      <use href="#kapblom" x="22" y="350" width="64" height="64"/>
+      <use href="#kapblad2" x="60" y="410" width="94" height="94"/>
+      <use href="#kapblom" x="126" y="468" width="62" height="62"/>
+      <use href="#kapblad" x="22" y="492" width="76" height="76"/>
+      <use href="#knopp" x="92" y="540" width="32" height="48"/>
+      <use href="#kapblad2" x="112" y="560" width="76" height="76"/>
+      <use href="#kapblom" x="34" y="590" width="60" height="60"/>
+    </symbol>
+
+    <!-- gyllene Jugendprydnad -->
+    <symbol id="pryd" viewBox="0 0 120 44">
+      <g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+        <path d="M60 40 L60 14"/>
+        <path d="M60 14 C50 4 36 8 38 18 C40 26 50 24 48 18"/>
+        <path d="M60 14 C70 4 84 8 82 18 C80 26 70 24 72 18"/>
+        <path d="M60 28 C44 30 26 22 14 28 C6 32 8 40 16 38"/>
+        <path d="M60 28 C76 30 94 22 106 28 C114 32 112 40 104 38"/>
+      </g>
+      <circle cx="60" cy="10" r="4.5" fill="currentColor"/>
+    </symbol>
+    <symbol id="linje" viewBox="0 0 360 60">
+      <g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round">
+        <path d="M10 32 C10 16 32 16 32 30 C32 40 20 40 20 32"/>
+        <path d="M32 30 C80 56 120 4 180 30 S280 56 328 30"/>
+        <path d="M328 30 C328 16 350 16 350 30 C350 40 338 40 338 32" transform="translate(-6 0)"/>
+      </g>
+      <path d="M180 30 C170 12 154 10 146 16 C152 28 166 32 180 30Z" fill="currentColor"/>
+      <path d="M180 30 C190 48 206 50 214 44 C208 32 194 28 180 30Z" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="topp">
+  <div class="wrap">
+    <a class="logga" href="index-v3.html" aria-label="CNaturen, startsidan"><img src="logga-utkast.webp" alt="CNaturen" width="150" height="63"></a>
+    <nav aria-label="Huvudmeny">
+      <ul class="meny">
+        <li><a href="#vad">Vad jag gör</a></li>
+        <li><a href="#om">Om mig</a></li>
+        <li><a href="#blogg">Blogg</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== HERO ===== -->
+<section class="hjalte" style="padding-bottom:90px">
+  <div class="rank r1" aria-hidden="true"><svg viewBox="0 0 220 700"><use href="#ranka" width="220" height="700"/></svg></div>
+  <div class="rank r2" aria-hidden="true" style="animation-delay:-3s"><svg viewBox="0 0 220 700"><use href="#ranka" width="220" height="700"/></svg></div>
+  <div class="rank r3 sp" aria-hidden="true" style="animation-delay:-5s"><svg viewBox="0 0 220 700"><use href="#ranka" width="220" height="700"/></svg></div>
+  <div class="rank r4 sp" aria-hidden="true" style="animation-delay:-2s"><svg viewBox="0 0 220 700"><use href="#ranka" width="220" height="700"/></svg></div>
+  <div class="ljus-prickar" aria-hidden="true">
+    <span style="left:30%;top:24%;animation-duration:9s;animation-delay:-1s"></span><span style="left:44%;top:70%;animation-duration:12s;animation-delay:-4s"></span>
+    <span style="left:52%;top:18%;animation-duration:10s;animation-delay:-6s"></span><span style="left:60%;top:56%;animation-duration:13s;animation-delay:-2s"></span>
+    <span style="left:68%;top:80%;animation-duration:8s;animation-delay:-5s"></span><span style="left:78%;top:30%;animation-duration:11s;animation-delay:-8s"></span>
+    <span style="left:86%;top:62%;animation-duration:14s;animation-delay:-3s"></span><span style="left:38%;top:50%;animation-duration:9s;animation-delay:-7s"></span>
+  </div>
+  <div class="wrap">
+    <div>
+      <p class="ovre">Den naturvårdande trädgårdsmästaren</p>
+      <h1>Låt oss se naturen.</h1>
+      <p class="ingress">Kunskap om hur man bygger upp och förvaltar hållbara gröna miljöer, så att både du och framtidens generationer kan använda och värna dem.</p>
+      <p>
+        <a class="knapp" href="#vad">Se vad jag kan hjälpa till med</a>
+        <a class="knapp ljus" href="#kontakt">Kontakta mig</a>
+      </p>
+    </div>
+    <div class="rambage">
+      <svg class="prydnad" aria-hidden="true" viewBox="0 0 120 44"><use href="#pryd" width="120" height="44"/></svg>
+      <div class="hang v" aria-hidden="true"><svg viewBox="0 0 220 700"><use href="#ranka" width="220" height="700"/></svg></div>
+      <div class="hang h" aria-hidden="true" style="animation-delay:-4s"><svg viewBox="0 0 220 700"><use href="#ranka" width="220" height="700"/></svg></div>
+      <div class="bage" role="img" aria-label="Plats för bild från Cecilia">
+        <div class="plats"><span>Här kommer en vacker bild från Cecilia</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="fade" aria-hidden="true" style="background:linear-gradient(#DDE6C4,#EDE5C4 50%,#F6E8CC)"></div>
+
+<section class="sek-namn">
+  <div class="rank r1" aria-hidden="true"><svg viewBox="0 0 220 700"><use href="#ranka" width="220" height="700"/></svg></div>
+  <div class="rank r2 sp" aria-hidden="true" style="animation-delay:-4s"><svg viewBox="0 0 220 700"><use href="#ranka" width="220" height="700"/></svg></div>
+  <div class="wrap">
+    <p class="ovre">Namnet</p>
+    <h2>C:et står för Cecilia, och för att se.</h2>
+    <svg class="guldlinje" viewBox="0 0 360 60" aria-hidden="true"><use href="#linje" width="360" height="60"/></svg>
+    <p class="smal">Jag heter Cecilia Lignell och har precis startat företaget CNaturen. C:t i namnet står naturligtvis för Cecilia, men också för att jag vill att folk ska <em>se</em> naturen: det vackra men också det viktiga, sakerna vi ofta tar för givet men som är grundläggande för att vi ska kunna leva på den här jorden.</p>
+  </div>
+</section>
+
+<div class="fade" aria-hidden="true" style="background:linear-gradient(#F6E8CC,#DDE3B8 50%,#CFE0B8)"></div>
+
+<!-- ===== VAD JAG GÖR ===== -->
+<section id="vad" class="sek-vad">
+  <div class="wrap">
+    <p class="ovre">Vad jag gör</p>
+    <h2>För dig som förvaltar en grönyta eller vill lära dig mer om</h2>
+    <div class="arkar">
+      <article class="ark">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#kapblom" width="100" height="100"/></svg>
+        <h3>En trädgård för framtiden</h3>
+        <p>Hur man bygger upp en livgivande och robust trädgård som klarar det som kommer.</p>
+      </article>
+      <article class="ark">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#kapblad" width="100" height="100"/></svg>
+        <h3>Odla på den yta du har</h3>
+        <p>Hur man odlar hållbart på den yta man har att tillgå, för självhushåll och beredskap.</p>
+      </article>
+      <article class="ark">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#kapblom" width="100" height="100"/></svg>
+        <h3>Jobba med naturen</h3>
+        <p>Hur man genom att jobba med och inte mot naturen kan gynna den biologiska mångfalden, och på så sätt även sig själv.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="fade" aria-hidden="true" style="background:linear-gradient(#CFE0B8,#EBDDBA 50%,#F8DFC0)"></div>
+
+<!-- ===== OM MIG ===== -->
+<section id="om" class="sek-om">
+  <div class="wrap om">
+    <div class="rambage">
+      <svg class="prydnad" aria-hidden="true" viewBox="0 0 120 44"><use href="#pryd" width="120" height="44"/></svg>
+      <div class="hang v" aria-hidden="true"><svg viewBox="0 0 220 700"><use href="#ranka" width="220" height="700"/></svg></div>
+      <div class="hang h" aria-hidden="true" style="animation-delay:-4s"><svg viewBox="0 0 220 700"><use href="#ranka" width="220" height="700"/></svg></div>
+      <div class="bage" role="img" aria-label="Plats för porträtt av Cecilia">
+        <div class="plats"><span>Här kommer ett porträtt av Cecilia</span></div>
+      </div>
+    </div>
+    <div>
+      <p class="ovre">Om mig</p>
+      <h2>Biolog och trädgårdsmästare</h2>
+      <p>Jag är utbildad biolog och trädgårdsmästare och kallar mig själv för den naturvårdande trädgårdsmästaren. Jag har startat CNaturen för att kunna förmedla mina kunskaper och erfarenheter om hur man bygger upp och förvaltar hållbara gröna miljöer.</p>
+      <p>Jag vill skapa förståelse och kunskap om hur man kan använda en grönyta och samtidigt värna den, så att även framtidens generationer kan ta del av den.</p>
+    </div>
+  </div>
+</section>
+
+<div class="fade" aria-hidden="true" style="background:linear-gradient(#F8DFC0,#8E9A78 55%,#1F4D3E)"></div>
+
+<!-- ===== VISION ===== -->
+<section class="sek-vision">
+  <div class="wrap vision">
+    <div>
+      <p class="ovre guld">Min vision</p>
+      <h2>Det jag vill förmedla, och lämna efter mig</h2>
+      <p>Jag vill inspirera genom att dela med mig av projekt jag har deltagit i genom livet. De har fått mig att vilja nå ut och ge andra kunskaper om sådant som jag tycker är viktigt att kunna.</p>
+      <p class="liten">Utkast: texten kan vässas tillsammans med Cecilia, med hennes egna ord om vision och livsprojekt.</p>
+    </div>
+    <svg class="linoleum" viewBox="0 0 520 520" role="img" aria-label="Linoleumtryck av en hare med bi och blommor">
+      <rect width="520" height="520" fill="#ECE6D6"/>
+      <g fill="none" stroke="#D3CBB4" stroke-width="3" stroke-linecap="round">
+        <path d="M20 40 C60 20 110 20 150 44"/><path d="M200 20 C240 6 290 8 330 26"/><path d="M380 50 C420 34 470 36 500 56"/>
+        <path d="M30 220 C60 206 100 206 130 222"/><path d="M60 300 C90 288 120 288 150 300"/><path d="M420 120 C450 108 480 110 506 124"/>
+      </g>
+      <g stroke="#14110F" stroke-width="4" fill="none" stroke-linecap="round">
+        <path d="M70 520 C66 420 74 300 84 160"/>
+        <path d="M84 160 L40 120 M84 160 L58 100 M84 160 L84 88 M84 160 L112 100 M84 160 L130 122"/>
+        <path d="M70 420 C40 400 28 380 34 352"/>
+      </g>
+      <g fill="#14110F"><circle cx="40" cy="116" r="9"/><circle cx="58" cy="94" r="9"/><circle cx="84" cy="82" r="9"/><circle cx="112" cy="94" r="9"/><circle cx="132" cy="118" r="9"/>
+        <circle cx="56" cy="124" r="6"/><circle cx="84" cy="112" r="6"/><circle cx="112" cy="124" r="6"/></g>
+      <path d="M34 352 C14 346 10 320 30 312 C42 330 44 342 34 352Z" fill="#14110F"/>
+      <g transform="translate(372 78) rotate(-18)">
+        <ellipse cx="0" cy="0" rx="26" ry="15" fill="#14110F"/>
+        <path d="M-6 -14 L-6 14 M6 -14 L6 14" stroke="#ECE6D6" stroke-width="4"/>
+        <ellipse cx="-4" cy="-26" rx="16" ry="9" fill="#ECE6D6" stroke="#14110F" stroke-width="3" transform="rotate(-20 -4 -26)"/>
+        <ellipse cx="8" cy="-24" rx="14" ry="8" fill="#ECE6D6" stroke="#14110F" stroke-width="3" transform="rotate(12 8 -24)"/>
+        <circle cx="30" cy="-2" r="7" fill="#14110F"/>
+      </g>
+      <path d="M318 200 C310 140 290 80 250 30 C232 22 226 40 232 62 C244 110 250 160 262 205Z" fill="#14110F"/>
+      <path d="M262 205 C240 160 215 110 170 70 C150 58 142 74 152 92 C176 135 196 175 212 215Z" fill="#14110F"/>
+      <path d="M470 285 C455 250 420 225 380 215 C350 208 330 200 318 195 L212 215 C170 250 120 300 100 380 C85 440 90 490 110 520 L400 520 C395 470 400 420 420 380 C432 350 440 330 452 316 C462 305 468 296 470 285Z" fill="#14110F"/>
+      <path d="M470 288 C455 300 440 312 430 330 C420 350 400 360 380 350 C395 330 410 312 430 296Z" fill="#ECE6D6"/>
+      <g stroke="#14110F" stroke-width="2" stroke-linecap="round" fill="none"><path d="M440 304 C430 318 420 328 408 336"/><path d="M450 296 C440 312 430 326 418 338"/><path d="M426 312 C418 324 408 332 398 338"/></g>
+      <g fill="none" stroke="#ECE6D6" stroke-width="3" stroke-linecap="round">
+        <path d="M295 180 C285 140 270 100 245 60"/><path d="M232 204 C216 168 196 132 166 96"/>
+        <path d="M330 250 C300 270 270 300 255 345"/><path d="M350 275 C322 305 300 345 295 395"/>
+        <path d="M300 240 C270 260 240 290 225 335"/><path d="M250 252 C220 282 190 322 175 372"/>
+        <path d="M200 305 C170 345 150 395 145 445"/><path d="M400 305 C390 345 385 385 388 435"/>
+        <path d="M420 345 C412 385 410 425 415 475"/><path d="M350 330 C335 370 328 410 332 455"/>
+        <path d="M262 370 C250 410 248 450 254 495"/><path d="M345 225 C360 211 385 212 396 226" stroke-width="4"/>
+      </g>
+      <circle cx="372" cy="240" r="17" fill="#ECE6D6"/><circle cx="372" cy="240" r="13" fill="#14110F"/><circle cx="378" cy="234" r="4" fill="#ECE6D6"/>
+      <ellipse cx="458" cy="278" rx="5" ry="3" fill="#ECE6D6"/>
+      <g stroke="#14110F" stroke-width="2" stroke-linecap="round"><path d="M472 284 L510 270"/><path d="M472 290 L512 292"/><path d="M468 296 L504 314"/></g>
+    </svg>
+  </div>
+</section>
+
+<div class="fade" aria-hidden="true" style="background:linear-gradient(#1F4D3E,#7F9A78 50%,#EEF1D6)"></div>
+
+<!-- ===== BLOGG ===== -->
+<section id="blogg" class="sek-blogg">
+  <div class="wrap">
+    <p class="ovre">Bloggen</p>
+    <h2>Livsprojektet på hemmaplan</h2>
+    <p class="smal">Här delar jag med mig av hur jag bygger upp olika miljöer på vår ca 4 hektar stora mark, för att skapa ett så hållbart liv som möjligt för mig, min familj och naturen i stort.</p>
+    <div class="inlagg">
+      <article class="post">
+        <div class="bild"><svg viewBox="0 0 300 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="210" fill="#D6E4BD"/><use href="#kapblad" x="30" y="90" width="110" height="110"/><use href="#kapblom" x="130" y="40" width="100" height="100"/><use href="#kapblad2" x="190" y="110" width="90" height="90"/></svg></div>
+        <div class="text"><p class="datum">Exempelinlägg</p><h3><a href="#blogg">Här kommer ditt första inlägg</a></h3><p class="liten">Rubrik, bild och text läggs in i ett enkelt formulär.</p></div>
+      </article>
+      <article class="post">
+        <div class="bild"><svg viewBox="0 0 300 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="210" fill="#F8DFC0"/><use href="#kapblom" x="60" y="30" width="110" height="110"/><use href="#knopp" x="190" y="40" width="40" height="60"/><use href="#kapblad" x="150" y="100" width="100" height="100"/></svg></div>
+        <div class="text"><p class="datum">Exempelinlägg</p><h3><a href="#blogg">Nya inlägg hamnar överst</a></h3><p class="liten">Äldre inlägg ligger kvar i listan.</p></div>
+      </article>
+      <article class="post">
+        <div class="bild"><svg viewBox="0 0 300 210" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="210" fill="#1F4D3E"/><circle cx="150" cy="130" r="80" fill="#2E6B55"/><use href="#aplet" x="0" y="0" width="0" height="0"/><use href="#kapblom" x="100" y="60" width="100" height="100"/><use href="#kapblad2" x="30" y="110" width="80" height="80"/><use href="#kapblad" x="200" y="120" width="80" height="80"/></svg></div>
+        <div class="text"><p class="datum">Exempelinlägg</p><h3><a href="#blogg">Varje bild får samma välvda ram</a></h3><p class="liten">Alla bilder får samma välvda form.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="fade" aria-hidden="true" style="background:linear-gradient(#EEF1D6,#7F9A78 50%,#14352B)"></div>
+
+<section id="kontakt" class="sek-kontakt">
+  <div class="rank r1" aria-hidden="true"><svg viewBox="0 0 220 700"><use href="#ranka" width="220" height="700"/></svg></div>
+  <div class="rank r2 sp" aria-hidden="true" style="animation-delay:-4s"><svg viewBox="0 0 220 700"><use href="#ranka" width="220" height="700"/></svg></div>
+  <div class="wrap kontakt">
+    <div>
+      <p class="ovre guld">Kontakt</p>
+      <h2>Hör av dig</h2>
+      <p>Berätta vad du funderar på, om det gäller en trädgård, en odling eller en grönyta som du vill förvalta på ett hållbart sätt.</p>
+    </div>
+    <div class="ruta">
+      <p><strong>Cecilia Lignell</strong><br>CNaturen</p>
+      <p>E-post: <em>läggs in när adressen är klar</em><br>Telefon: <em>läggs in vid behov</em></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#kapblom" width="100" height="100"/></svg>
+    <p>CNaturen · Cecilia Lignell · Den naturvårdande trädgårdsmästaren</p>
+  </div>
+</footer>
+
+</body>
+</html>

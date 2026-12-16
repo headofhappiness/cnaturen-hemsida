@@ -1,0 +1,185 @@
+/* CNaturen – version 3: ljus Jugendträdgård efter kapucinerbilden.
+   Blek salvia, stora gröna blad, aprikosorange blommor, gyllene bågar med turkos ring. */
+@font-face{font-family:"Work Sans";font-style:normal;font-weight:100 900;font-display:swap;
+  src:url("worksans-wght-latin-ext.woff2") format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Work Sans";font-style:normal;font-weight:100 900;font-display:swap;
+  src:url("worksans-wght-latin.woff2") format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:200 900;font-display:swap;
+  src:url("sourceserif4-200-900-normal-latin-ext.woff2") format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:200 900;font-display:swap;
+  src:url("sourceserif4-200-900-normal-latin.woff2") format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  --text:#26361F;
+  --skog:#1F4D3E;
+  --skog-djup:#14352B;
+  --gron:#2F6B4A;
+  --salvia:#DDE6C4;
+  --salvia-ljus:#EEF1D6;
+  --salvia-mork:#C3D6AA;
+  --apelsin:#F58A3A;
+  --aprikos:#F9A24E;
+  --persika:#F8DFC0;
+  --kram:#FBF4DD;
+  --guld:#B99A3E;
+  --guld-ljus:#E3C766;
+  --turkos:#2E8B78;
+  --brun:#4A2F1A;
+  --korn:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .2 0 0 0 0 .25 0 0 0 0 .1 0 0 0 .08 0'/></filter><rect width='220' height='220' filter='url(%23n)'/></svg>");
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--salvia);color:var(--text);font-family:"Work Sans",system-ui,sans-serif;font-size:18px;line-height:1.7;overflow-x:hidden}
+img,svg{max-width:100%;display:block}
+a{color:var(--gron);text-underline-offset:3px}
+a:hover{color:var(--apelsin)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px;position:relative;z-index:2}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:800;line-height:1.08;color:var(--skog);margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-size:clamp(2.8rem,6.4vw,4.9rem)}
+h2{font-size:clamp(1.9rem,4vw,2.9rem)}
+h3{font-size:1.3rem;line-height:1.2}
+p{margin:0 0 1em}
+.liten{font-size:.92rem}
+.smal{max-width:40em}
+.mitten{text-align:center}
+.mitten .smal{margin-left:auto;margin-right:auto}
+.ovre{display:inline-flex;align-items:center;gap:12px;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--apelsin);margin-bottom:1rem}
+.ovre::before,.ovre::after{content:"";width:34px;height:2px;background:currentColor;border-radius:2px}
+.ovre.guld{color:var(--guld-ljus)}
+
+/* topp */
+.topp{background:#FDFBEF var(--korn);position:sticky;top:0;z-index:6;border-bottom:3px solid var(--guld);box-shadow:0 3px 0 var(--salvia-ljus),0 5px 0 var(--guld)}
+.topp .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.logga img{height:52px;width:auto;mix-blend-mode:multiply;filter:contrast(1.3) brightness(1.02)}
+.meny{display:flex;gap:6px;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.meny a{display:block;color:var(--skog);text-decoration:none;font-weight:600;font-size:.98rem;padding:7px 18px;border-radius:999px}
+.meny a:hover{background:var(--skog);color:var(--guld-ljus)}
+
+/* knappar */
+.knapp{display:inline-block;background:var(--apelsin);color:#fff;text-decoration:none;font-weight:700;padding:14px 30px;border-radius:999px;margin:6px 10px 0 0;border:2px solid var(--apelsin);box-shadow:0 8px 20px rgba(200,90,20,.28);transition:background .2s}
+.knapp:hover{background:var(--skog);border-color:var(--skog);color:#fff}
+.knapp.ljus{background:transparent;color:var(--skog);border-color:var(--skog);box-shadow:none}
+.knapp.ljus:hover{background:var(--skog);color:#fff}
+
+/* hängande rankor: gungar mjukt */
+.rank{position:absolute;top:-4px;pointer-events:none;z-index:1;transform-origin:50% 0;animation:gunga 9s ease-in-out infinite alternate}
+.rank.sp{animation-name:gungas;transform:scaleX(-1)}
+@keyframes gunga{0%{transform:rotate(-1.6deg)}100%{transform:rotate(1.8deg)}}
+@keyframes gungas{0%{transform:scaleX(-1) rotate(-1.6deg)}100%{transform:scaleX(-1) rotate(1.8deg)}}
+.rank svg{width:100%;height:100%}
+
+/* ===== HERO ===== */
+.hjalte{position:relative;overflow:hidden;padding:70px 0 90px;
+  background-image:radial-gradient(ellipse 55% 70% at 72% 40%,rgba(255,245,200,.85),transparent 70%),linear-gradient(120deg,#DDE6C4,#EAEFCB,#F6E8CC,#EAEFCB,#DDE6C4);background-size:100% 100%,300% 300%;animation:skift 28s ease-in-out infinite alternate}
+@keyframes skift{0%{background-position:0% 50%}100%{background-position:100% 50%}}
+.hjalte .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:50px;align-items:center}
+.hjalte .ingress{font-size:1.2rem;max-width:30em;color:#3A4D30}
+.hjalte .r1{left:-20px;width:150px;height:480px}
+.hjalte .r2,.hjalte .r4{display:none}
+.hjalte .r3{right:-16px;width:160px;height:510px}
+
+/* Jugendbåge med guldkant och turkos ring */
+.rambage{position:relative;width:100%;max-width:360px;margin:34px auto}
+.bage{position:relative;aspect-ratio:4/5;border-radius:999px 999px 0 0;background:linear-gradient(180deg,#C8DDB0,#E8EFCF);border:5px solid var(--guld);
+  box-shadow:0 0 0 7px var(--salvia-ljus),0 0 0 10px var(--guld),0 0 0 19px var(--salvia-ljus),0 0 0 22px var(--turkos),0 24px 50px rgba(40,80,40,.28);overflow:hidden}
+.bage img{width:100%;height:100%;object-fit:cover}
+.plats{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:26px 18px;font-size:.9rem;font-weight:600}
+.plats span{background:var(--kram);border:2px solid var(--guld);padding:8px 16px;border-radius:999px;color:var(--skog)}
+.prydnad{position:absolute;left:50%;top:-52px;width:120px;height:44px;transform:translateX(-50%);color:var(--guld);z-index:3}
+
+/* övergångar */
+.fade{display:block;height:130px;margin-top:-1px}
+
+section{padding:76px 0;position:relative;overflow:hidden}
+.sek-namn{text-align:center;
+  background-image:radial-gradient(ellipse 60% 80% at 50% 0%,rgba(255,250,215,.8),transparent 70%),linear-gradient(115deg,#F6E8CC,#FBF1D6,#F3DFC0,#F9EBD0,#F6E8CC);background-size:100% 100%,300% 300%;animation:skift 30s ease-in-out infinite alternate}
+.guldlinje{width:280px;height:46px;color:var(--guld);margin:0 auto 14px}
+.sek-namn .smal{margin-left:auto;margin-right:auto}
+.sek-namn .r1{left:-30px;width:130px;height:400px}
+.sek-namn .r2{right:-30px;width:130px;height:420px}
+
+/* ===== VAD JAG GÖR: arch-fönster ===== */
+.sek-vad{background-image:radial-gradient(ellipse 70% 60% at 50% 100%,rgba(255,255,230,.6),transparent 70%),linear-gradient(115deg,#CFE0B8,#C3D9A9,#D4E4BC,#C6DBAD,#CFE0B8);background-size:100% 100%,300% 300%;animation:skift 32s ease-in-out infinite alternate}
+.arkar{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;margin-top:70px}
+.ark{position:relative;background:linear-gradient(180deg,#FFFBEA,#F7F0D2);border:3px solid var(--guld);border-radius:999px 999px 26px 26px;padding:120px 26px 34px;text-align:center;
+  box-shadow:0 0 0 6px rgba(255,255,255,.55),0 0 0 9px var(--turkos),0 18px 40px rgba(40,80,40,.25)}
+.ark svg{position:absolute;top:30px;left:50%;transform:translateX(-50%);width:86px;height:86px}
+.ark h3{margin-bottom:.4em}
+.ark p{margin:0;font-size:1rem;line-height:1.6}
+
+/* ===== OM MIG ===== */
+.sek-om{background-image:radial-gradient(ellipse 60% 70% at 25% 45%,rgba(255,250,225,.75),transparent 70%),linear-gradient(115deg,#F8DFC0,#F5D3AA,#FAE5C8,#F4D5AE,#F8DFC0);background-size:100% 100%,300% 300%;animation:skift 30s ease-in-out infinite alternate}
+.om{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.hang{position:absolute;top:-34px;width:140px;height:440px;pointer-events:none;z-index:2;transform-origin:50% 0;animation:gunga 10s ease-in-out infinite alternate}
+.hang.v{left:-92px}
+.hang.h{right:-92px;transform:scaleX(-1);animation-name:gungas}
+.hang svg{width:100%;height:100%}
+
+/* ===== VISION: mörk skog med linoleumhare ===== */
+.sek-vision{color:#F4EBCB;background-image:radial-gradient(ellipse 60% 70% at 78% 45%,rgba(120,200,150,.22),transparent 70%),linear-gradient(115deg,#1F4D3E,#24594A,#1B4538,#22554A,#1F4D3E);background-size:100% 100%,300% 300%;animation:skift 34s ease-in-out infinite alternate}
+.sek-vision h2{color:var(--guld-ljus)}
+.vision{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.linoleum{width:100%;max-width:440px;height:auto;margin:0 auto;border-radius:999px 999px 18px 18px;border:4px solid var(--guld);box-shadow:0 0 0 8px var(--skog),0 0 0 11px var(--guld),0 20px 50px rgba(0,0,0,.4)}
+.sek-vision .liten{opacity:.8}
+
+/* ===== BLOGG ===== */
+.sek-blogg{background-image:radial-gradient(ellipse 60% 60% at 50% 0%,rgba(255,255,235,.7),transparent 70%),linear-gradient(115deg,#EEF1D6,#E3ECC8,#F3F1D8,#E6EECB,#EEF1D6);background-size:100% 100%,300% 300%;animation:skift 30s ease-in-out infinite alternate}
+.inlagg{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:36px}
+.post{background:linear-gradient(180deg,#FFFBEA,#F7F0D2);border:2px solid var(--guld);border-radius:28px;overflow:hidden;box-shadow:0 0 0 5px rgba(255,255,255,.6),0 16px 36px rgba(40,80,40,.2)}
+.post .bild{aspect-ratio:3/2.1;position:relative;overflow:hidden;border-bottom:2px solid var(--guld);border-radius:220px 220px 0 0}
+.post .bild svg{position:absolute;inset:0;width:100%;height:100%}
+.post .bild img{width:100%;height:100%;object-fit:cover}
+.post .text{padding:20px 24px 28px}
+.post .datum{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--apelsin);margin-bottom:.3rem}
+.post h3{margin-bottom:.4em;font-size:1.2rem}
+.post a{color:var(--skog);text-decoration:none}
+.post a:hover{color:var(--apelsin)}
+
+/* ===== KONTAKT ===== */
+.sek-kontakt{color:#F4EBCB;background-image:radial-gradient(ellipse 60% 70% at 70% 30%,rgba(242,177,60,.14),transparent 70%),linear-gradient(115deg,#14352B,#1B4538,#102E25);background-size:100% 100%,300% 300%;animation:skift 30s ease-in-out infinite alternate}
+.sek-kontakt h2{color:var(--guld-ljus)}
+.kontakt{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.ruta{background:linear-gradient(180deg,#FFFBEA,#F3E9C6);color:var(--text);border-radius:90px 24px 24px 24px;padding:40px 40px 34px;border:3px solid var(--guld);box-shadow:0 0 0 6px var(--skog-djup),0 0 0 9px var(--guld),0 20px 50px rgba(0,0,0,.45)}
+.ruta p:last-child{margin:0}
+.sek-kontakt .r1{left:-20px;width:130px;height:380px}
+.sek-kontakt .r2{right:-20px;width:130px;height:400px}
+
+footer{background:#0E2A21;color:#D8D3A8;padding:30px 0;font-size:.92rem}
+footer .wrap{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+footer svg{width:34px;height:34px;flex:none}
+footer p{margin:0}
+
+/* strösslade ljuspunkter i hjälten */
+.ljus-prickar{position:absolute;inset:0;z-index:1;pointer-events:none}
+.ljus-prickar span{position:absolute;width:7px;height:7px;border-radius:50%;background:#FFF6C0;box-shadow:0 0 10px 4px rgba(255,205,90,.65),0 0 24px 8px rgba(255,190,70,.3);animation:flyg 10s ease-in-out infinite alternate}
+@keyframes flyg{0%{transform:translate(0,0);opacity:.2}30%{opacity:1}60%{opacity:.5}100%{transform:translate(30px,-40px);opacity:.95}}
+
+:focus-visible{outline:4px solid var(--turkos);outline-offset:3px}
+
+@media (max-width:860px){
+  body{font-size:17px}
+  .hjalte{padding:50px 0 70px}
+  .hjalte .wrap,.om,.vision,.kontakt{grid-template-columns:1fr;gap:34px}
+  .arkar,.inlagg{grid-template-columns:1fr}
+  .arkar{margin-top:40px;max-width:420px;margin-left:auto;margin-right:auto}
+  .arkar{gap:50px}
+  section{padding:54px 0}
+  .topp{position:static}
+  .meny{gap:2px}
+  .meny a{padding:6px 12px}
+  .fade{height:80px}
+  .rambage{max-width:270px}
+  .hang{width:96px;height:300px;top:-22px}
+  .hang.v{left:-56px}
+  .hang.h{right:-56px}
+  .hjalte .rank,.sek-namn .rank,.sek-kontakt .rank{display:none}
+  .prydnad{width:90px;height:34px;top:-40px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rank,.hang,.hjalte,.sek-namn,.sek-vad,.sek-om,.sek-vision,.sek-blogg,.sek-kontakt,.ljus-prickar span{animation:none}
+}
