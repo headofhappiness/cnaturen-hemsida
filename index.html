@@ -10,6 +10,24 @@
 </head>
 <body>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="blomma" viewBox="0 0 100 100">
+      <g fill="#3B2314">
+        <ellipse cx="50" cy="20" rx="12" ry="20"/>
+        <ellipse cx="50" cy="20" rx="12" ry="20" transform="rotate(45 50 50)"/>
+        <ellipse cx="50" cy="20" rx="12" ry="20" transform="rotate(90 50 50)"/>
+        <ellipse cx="50" cy="20" rx="12" ry="20" transform="rotate(135 50 50)"/>
+        <ellipse cx="50" cy="20" rx="12" ry="20" transform="rotate(180 50 50)"/>
+        <ellipse cx="50" cy="20" rx="12" ry="20" transform="rotate(225 50 50)"/>
+        <ellipse cx="50" cy="20" rx="12" ry="20" transform="rotate(270 50 50)"/>
+        <ellipse cx="50" cy="20" rx="12" ry="20" transform="rotate(315 50 50)"/>
+      </g>
+      <circle cx="50" cy="50" r="16" fill="#FBEFD5"/>
+    </symbol>
+  </defs>
+</svg>
+
 <header class="topp">
   <div class="wrap">
     <a class="logga" href="index.html" aria-label="CNaturen, startsidan"><img src="logga-utkast.webp" alt="CNaturen" width="150" height="63"></a>
@@ -26,7 +44,15 @@
 
 <main>
 
-<section class="hjalte">
+<section class="hjalte" style="padding-bottom:70px">
+  <svg class="sol" viewBox="0 0 760 760" aria-hidden="true">
+    <circle cx="380" cy="380" r="380" fill="#E0662A"/>
+    <circle cx="380" cy="380" r="320" fill="#EBAA2B"/>
+    <circle cx="380" cy="380" r="260" fill="#7A8A2E"/>
+    <circle cx="380" cy="380" r="200" fill="#167A7D"/>
+    <circle cx="380" cy="380" r="140" fill="#B8482A"/>
+    <circle cx="380" cy="380" r="80" fill="#FBEFD5"/>
+  </svg>
   <div class="wrap">
     <div>
       <p class="ovre">Den naturvårdande trädgårdsmästaren</p>
@@ -43,13 +69,9 @@
   </div>
 </section>
 
-<svg class="orn" viewBox="0 0 360 40" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-  <path d="M10 20 C70 4, 120 36, 180 20 C240 4, 290 36, 350 20"/>
-  <path d="M180 20 C170 6, 160 6, 156 12 C162 18, 172 20, 180 20 Z" fill="currentColor" stroke="none"/>
-  <path d="M180 20 C190 34, 200 34, 204 28 C198 22, 188 20, 180 20 Z" fill="currentColor" stroke="none"/>
-</svg>
+<svg class="vag" viewBox="0 0 1440 70" preserveAspectRatio="none" style="background:#FBEFD5" aria-hidden="true"><path style="fill:#EBAA2B" d="M0 35 C120 0 240 70 360 35 S600 0 720 35 S960 70 1080 35 S1320 0 1440 35 L1440 70 L0 70 Z"/></svg>
 
-<section class="mitten">
+<section class="sek-namn mitten">
   <div class="wrap">
     <p class="ovre">Namnet</p>
     <h2>C:et står för Cecilia, och för att se.</h2>
@@ -57,20 +79,25 @@
   </div>
 </section>
 
-<section id="vad" class="band">
+<svg class="vag" viewBox="0 0 1440 70" preserveAspectRatio="none" style="background:#EBAA2B" aria-hidden="true"><path style="fill:#167A7D" d="M0 35 C120 70 240 0 360 35 S600 70 720 35 S960 0 1080 35 S1320 70 1440 35 L1440 70 L0 70 Z"/></svg>
+
+<section id="vad" class="sek-vad">
   <div class="wrap">
     <p class="ovre">Vad jag gör</p>
     <h2>För dig som förvaltar en grönyta eller vill lära dig mer om</h2>
     <div class="kort3">
       <article class="kort">
+        <svg aria-hidden="true"><use href="#blomma"/></svg>
         <h3>En trädgård för framtiden</h3>
         <p>Hur man bygger upp en livgivande och robust trädgård som klarar det som kommer.</p>
       </article>
       <article class="kort">
+        <svg aria-hidden="true"><use href="#blomma"/></svg>
         <h3>Odla på den yta du har</h3>
         <p>Hur man odlar hållbart på den yta man har att tillgå, för självhushåll och beredskap.</p>
       </article>
       <article class="kort">
+        <svg aria-hidden="true"><use href="#blomma"/></svg>
         <h3>Jobba med naturen</h3>
         <p>Hur man genom att jobba med och inte mot naturen kan gynna den biologiska mångfalden, och på så sätt även sig själv.</p>
       </article>
@@ -78,7 +105,9 @@
   </div>
 </section>
 
-<section id="om">
+<svg class="vag" viewBox="0 0 1440 70" preserveAspectRatio="none" style="background:#167A7D" aria-hidden="true"><path style="fill:#FBEFD5" d="M0 35 C120 0 240 70 360 35 S600 0 720 35 S960 70 1080 35 S1320 0 1440 35 L1440 70 L0 70 Z"/></svg>
+
+<section id="om" class="sek-om">
   <div class="wrap om">
     <div class="bage" role="img" aria-label="Plats för porträtt av Cecilia">
       <div class="plats"><span>Här kommer ett porträtt av Cecilia</span></div>
@@ -92,7 +121,15 @@
   </div>
 </section>
 
-<section class="band gron">
+<svg class="vag" viewBox="0 0 1440 70" preserveAspectRatio="none" style="background:#FBEFD5" aria-hidden="true"><path style="fill:#2E5233" d="M0 35 C120 70 240 0 360 35 S600 70 720 35 S960 0 1080 35 S1320 70 1440 35 L1440 70 L0 70 Z"/></svg>
+
+<section class="sek-vision">
+  <svg viewBox="0 0 400 400" aria-hidden="true" style="position:absolute;right:-110px;bottom:-130px;width:420px;height:420px">
+    <circle cx="200" cy="200" r="200" fill="#EBAA2B"/>
+    <circle cx="200" cy="200" r="150" fill="#E0662A"/>
+    <circle cx="200" cy="200" r="100" fill="#B8482A"/>
+    <circle cx="200" cy="200" r="50" fill="#FBEFD5"/>
+  </svg>
   <div class="wrap smal">
     <p class="ovre">Min vision</p>
     <h2>Det jag vill förmedla, och lämna efter mig</h2>
@@ -101,33 +138,37 @@
   </div>
 </section>
 
-<section id="blogg">
+<svg class="vag" viewBox="0 0 1440 70" preserveAspectRatio="none" style="background:#2E5233" aria-hidden="true"><path style="fill:#F3C6A5" d="M0 35 C120 0 240 70 360 35 S600 0 720 35 S960 70 1080 35 S1320 0 1440 35 L1440 70 L0 70 Z"/></svg>
+
+<section id="blogg" class="sek-blogg">
   <div class="wrap">
     <p class="ovre">Bloggen</p>
     <h2>Livsprojektet på hemmaplan</h2>
     <p class="smal">Här delar jag med mig av hur jag bygger upp olika miljöer på vår ca 4 hektar stora mark, för att skapa ett så hållbart liv som möjligt för mig, min familj och naturen i stort.</p>
     <div class="inlagg">
       <article class="post">
-        <div class="bild"></div>
+        <div class="bild"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="300" height="200" fill="#BFE3DF"/><circle cx="150" cy="200" r="150" fill="#E0662A"/><circle cx="150" cy="200" r="115" fill="#EBAA2B"/><circle cx="150" cy="200" r="80" fill="#7A8A2E"/><circle cx="150" cy="200" r="45" fill="#167A7D"/></svg></div>
         <div class="text"><p class="datum">Exempelinlägg</p><h3><a href="blogg.html">Här kommer ditt första inlägg</a></h3><p class="liten">Rubrik, bild och text läggs in i ett enkelt formulär.</p></div>
       </article>
       <article class="post">
-        <div class="bild" style="background:var(--orange-ljus)"></div>
+        <div class="bild"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="300" height="200" fill="#EBAA2B"/><circle cx="150" cy="200" r="150" fill="#167A7D"/><circle cx="150" cy="200" r="115" fill="#BFE3DF"/><circle cx="150" cy="200" r="80" fill="#E0662A"/><circle cx="150" cy="200" r="45" fill="#B8482A"/></svg></div>
         <div class="text"><p class="datum">Exempelinlägg</p><h3><a href="blogg.html">Nya inlägg hamnar överst</a></h3><p class="liten">Äldre inlägg ligger kvar i listan.</p></div>
       </article>
       <article class="post">
-        <div class="bild" style="background:var(--gron-ljus)"></div>
-        <div class="text"><p class="datum">Exempelinlägg</p><h3><a href="blogg.html">Bilderna visas i samma stil</a></h3><p class="liten">Alla bilder får samma jugendinspirerade ram.</p></div>
+        <div class="bild"><svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="300" height="200" fill="#F3C6A5"/><circle cx="150" cy="200" r="150" fill="#7A8A2E"/><circle cx="150" cy="200" r="115" fill="#2E5233"/><circle cx="150" cy="200" r="80" fill="#EBAA2B"/><circle cx="150" cy="200" r="45" fill="#E0662A"/></svg></div>
+        <div class="text"><p class="datum">Exempelinlägg</p><h3><a href="blogg.html">Bilderna får samma runda ramar</a></h3><p class="liten">Alla bilder får samma 70-talsinspirerade form.</p></div>
       </article>
     </div>
-    <p style="margin-top:28px"><a class="knapp ljus" href="blogg.html">Till bloggen</a></p>
+    <p style="margin-top:34px"><a class="knapp" href="blogg.html">Till bloggen</a></p>
   </div>
 </section>
 
-<section id="kontakt" class="band">
+<svg class="vag" viewBox="0 0 1440 70" preserveAspectRatio="none" style="background:#F3C6A5" aria-hidden="true"><path style="fill:#3B2314" d="M0 35 C120 70 240 0 360 35 S600 70 720 35 S960 0 1080 35 S1320 70 1440 35 L1440 70 L0 70 Z"/></svg>
+
+<section id="kontakt" class="sek-kontakt">
   <div class="wrap kontakt">
     <div>
-      <p class="ovre">Kontakt</p>
+      <p class="ovre" style="background:var(--senap);color:var(--brun)">Kontakt</p>
       <h2>Hör av dig</h2>
       <p>Berätta vad du funderar på, om det gäller en trädgård, en odling eller en grönyta som du vill förvalta på ett hållbart sätt.</p>
     </div>
@@ -141,8 +182,9 @@
 </main>
 
 <footer>
+  <div class="band-remsa" aria-hidden="true"><span style="background:#E0662A"></span><span style="background:#EBAA2B"></span><span style="background:#7A8A2E"></span><span style="background:#167A7D"></span><span style="background:#B8482A"></span></div>
   <div class="wrap">
-    <p style="margin:0">CNaturen · Cecilia Lignell · Den naturvårdande trädgårdsmästaren</p>
+    <p>CNaturen · Cecilia Lignell · Den naturvårdande trädgårdsmästaren</p>
   </div>
 </footer>
 
