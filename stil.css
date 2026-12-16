@@ -68,6 +68,18 @@ p{margin:0 0 1em}
 .plats{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:26px 18px;font-size:.9rem;font-weight:600}
 .plats span{background:var(--kramp);border:2px solid var(--brun);padding:8px 16px;border-radius:999px}
 
+/* Jugend: ranka runt bildbågen, sidoranka och svepande linje */
+.rambage{position:relative}
+.ranka{position:absolute;pointer-events:none;z-index:2}
+.rambage .ranka.v{left:-6px;bottom:-14px;width:112px;height:294px}
+.rambage .ranka.h{right:-6px;bottom:-14px;width:88px;height:231px;transform:scaleX(-1)}
+.ranka.sida{display:none;top:10px;width:100px;height:262px;z-index:0}
+.ranka.sida.vanster{left:-108px}
+.ranka.sida.hoger{right:-108px;transform:scaleX(-1)}
+.sek-namn .wrap,.sek-blogg .wrap{position:relative}
+.jugend{width:270px;height:46px;color:var(--brun);margin:0 auto 14px}
+@media (min-width:1300px){.ranka.sida{display:block}}
+
 /* vågor mellan sektioner */
 .vag{display:block;width:100%;height:70px;margin-top:-1px}
 .vag.upp{margin-top:0;margin-bottom:-1px}
@@ -140,5 +152,7 @@ footer p{margin:0}
   .meny{gap:4px}
   .meny a{padding:6px 13px}
   .vag{height:44px}
+  .rambage .ranka.v{width:78px;height:205px}
+  .rambage .ranka.h{width:62px;height:163px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

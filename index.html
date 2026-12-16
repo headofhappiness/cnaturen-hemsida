@@ -6,7 +6,7 @@
 <title>CNaturen – Den naturvårdande trädgårdsmästaren</title>
 <meta name="description" content="CNaturen delar kunskap om hållbara gröna miljöer, odling och biologisk mångfald. Cecilia Lignell är biolog och trädgårdsmästare.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="stil.css?v=2">
+<link rel="stylesheet" href="stil.css?v=3">
 </head>
 <body>
 
@@ -24,6 +24,37 @@
         <ellipse cx="50" cy="20" rx="12" ry="20" transform="rotate(315 50 50)"/>
       </g>
       <circle cx="50" cy="50" r="16" fill="#FBEFD5"/>
+    </symbol>
+    <!-- Jugendranka: svepande stam med spiraler, blad och knoppar -->
+    <symbol id="ranka" viewBox="0 0 160 420">
+      <g fill="none" stroke="#2E5233" stroke-width="5" stroke-linecap="round">
+        <path d="M82 420 C82 362 28 346 48 294 C68 244 132 246 112 194 C92 146 30 154 50 102 C66 62 112 72 106 38 C103 16 84 10 77 23 C71 34 84 44 93 37"/>
+        <path d="M112 194 C134 186 150 200 142 214 C136 224 122 218 126 208" stroke-width="3.5"/>
+        <path d="M48 294 C26 292 12 306 20 318 C26 326 38 320 34 312" stroke-width="3.5"/>
+        <path d="M50 102 C30 94 14 104 20 118 C25 126 36 120 33 112" stroke-width="3.5"/>
+      </g>
+      <g stroke="#2E5233" stroke-width="2">
+        <path d="M60 326 C42 316 28 330 20 350 C42 356 58 346 60 326Z" fill="#7A8A2E"/>
+        <path d="M118 300 C138 296 152 280 154 262 C132 264 116 276 118 300Z" fill="#167A7D"/>
+        <path d="M48 294 C34 276 44 252 62 244 C70 264 62 284 48 294Z" fill="#7A8A2E"/>
+        <path d="M110 194 C126 176 124 152 108 140 C98 158 100 180 110 194Z" fill="#2E5233"/>
+        <path d="M80 146 C62 156 40 150 30 134 C48 124 72 128 80 146Z" fill="#7A8A2E"/>
+        <path d="M108 80 C126 76 140 62 142 46 C122 48 108 60 108 80Z" fill="#167A7D"/>
+        <path d="M50 102 C34 86 40 64 56 56 C64 72 60 92 50 102Z" fill="#7A8A2E"/>
+      </g>
+      <circle cx="93" cy="37" r="7" fill="#E0662A" stroke="#3B2314" stroke-width="2"/>
+      <circle cx="142" cy="214" r="6" fill="#EBAA2B" stroke="#3B2314" stroke-width="2"/>
+      <circle cx="20" cy="118" r="6" fill="#B8482A" stroke="#3B2314" stroke-width="2"/>
+    </symbol>
+    <!-- Svepande Jugendlinje med spiraler i ändarna -->
+    <symbol id="linje" viewBox="0 0 360 60">
+      <g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round">
+        <path d="M10 32 C10 16 32 16 32 30 C32 40 20 40 20 32"/>
+        <path d="M32 30 C80 56 120 4 180 30 S280 56 328 30"/>
+        <path d="M328 30 C328 16 350 16 350 30 C350 40 338 40 338 32" transform="translate(-6 0)"/>
+      </g>
+      <path d="M180 30 C170 12 154 10 146 16 C152 28 166 32 180 30Z" fill="currentColor"/>
+      <path d="M180 30 C190 48 206 50 214 44 C208 32 194 28 180 30Z" fill="currentColor"/>
     </symbol>
   </defs>
 </svg>
@@ -63,8 +94,12 @@
         <a class="knapp ljus" href="#kontakt">Kontakta mig</a>
       </p>
     </div>
-    <div class="bage" role="img" aria-label="Plats för bild från Cecilia">
-      <div class="plats"><span>Här kommer en vacker bild från Cecilia</span></div>
+    <div class="rambage">
+      <svg class="ranka v" aria-hidden="true"><use href="#ranka"/></svg>
+      <svg class="ranka h" aria-hidden="true"><use href="#ranka"/></svg>
+      <div class="bage" role="img" aria-label="Plats för bild från Cecilia">
+        <div class="plats"><span>Här kommer en vacker bild från Cecilia</span></div>
+      </div>
     </div>
   </div>
 </section>
@@ -73,8 +108,11 @@
 
 <section class="sek-namn mitten">
   <div class="wrap">
+    <svg class="ranka sida vanster" aria-hidden="true"><use href="#ranka"/></svg>
+    <svg class="ranka sida hoger" aria-hidden="true"><use href="#ranka"/></svg>
     <p class="ovre">Namnet</p>
     <h2>C:et står för Cecilia, och för att se.</h2>
+    <svg class="jugend" viewBox="0 0 360 60" aria-hidden="true"><use href="#linje"/></svg>
     <p class="smal">Jag heter Cecilia Lignell och har precis startat företaget CNaturen. C:t i namnet står naturligtvis för Cecilia, men också för att jag vill att folk ska <em>se</em> naturen: det vackra men också det viktiga, sakerna vi ofta tar för givet men som är grundläggande för att vi ska kunna leva på den här jorden.</p>
   </div>
 </section>
@@ -109,8 +147,12 @@
 
 <section id="om" class="sek-om">
   <div class="wrap om">
-    <div class="bage" role="img" aria-label="Plats för porträtt av Cecilia">
-      <div class="plats"><span>Här kommer ett porträtt av Cecilia</span></div>
+    <div class="rambage">
+      <svg class="ranka v" aria-hidden="true"><use href="#ranka"/></svg>
+      <svg class="ranka h" aria-hidden="true"><use href="#ranka"/></svg>
+      <div class="bage" role="img" aria-label="Plats för porträtt av Cecilia">
+        <div class="plats"><span>Här kommer ett porträtt av Cecilia</span></div>
+      </div>
     </div>
     <div>
       <p class="ovre">Om mig</p>
@@ -142,6 +184,7 @@
 
 <section id="blogg" class="sek-blogg">
   <div class="wrap">
+    <svg class="ranka sida hoger" aria-hidden="true" style="top:20px"><use href="#ranka"/></svg>
     <p class="ovre">Bloggen</p>
     <h2>Livsprojektet på hemmaplan</h2>
     <p class="smal">Här delar jag med mig av hur jag bygger upp olika miljöer på vår ca 4 hektar stora mark, för att skapa ett så hållbart liv som möjligt för mig, min familj och naturen i stort.</p>
